@@ -63,7 +63,7 @@ async function createAlbum(req, res) {
         const album = await albumModel.create({
             title,
             artist: decoded.id,
-            musics: musics,
+            musics: musicIds,
         })
 
         res.status(201).json({
